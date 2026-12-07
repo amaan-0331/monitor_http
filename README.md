@@ -14,7 +14,7 @@ requests and responses through the `monitor` package automatically.
 
 ```yaml
 dependencies:
-  monitor_http: ^0.1.0
+  monitor_http: ^1.2.0
 ```
 
 ```bash
@@ -26,7 +26,7 @@ flutter pub add monitor_http
 Initialize Monitor once at app startup:
 
 ```dart
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:monitor/monitor.dart';
 
 void main() {

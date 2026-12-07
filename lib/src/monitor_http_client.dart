@@ -12,7 +12,7 @@ http.Client createMonitorClient({http.Client? inner}) {
 
 /// A [http.Client] wrapper that automatically tracks HTTP activity with Monitor.
 class MonitorHttpClient extends http.BaseClient {
-  MonitorHttpClient({http.Client? inner}) : _inner = inner ?? http.Client();
+  new({http.Client? inner}) : _inner = inner ?? http.Client();
 
   final http.Client _inner;
 
@@ -143,7 +143,7 @@ http.StreamedResponse _wrapResponse(
 }
 
 class _ResponseAccumulator {
-  _ResponseAccumulator({required this.captureBody})
+  new({required this.captureBody})
     : _builder = captureBody ? BytesBuilder(copy: false) : null;
 
   final bool captureBody;
